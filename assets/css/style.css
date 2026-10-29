@@ -1,0 +1,112 @@
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  color: #fff;
+}
+
+.navbar {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 6%;
+}
+
+.logos {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.logos img {
+  height: 60px;
+  width: auto;
+}
+.navbar nav {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.navbar nav a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+.navbar nav a:hover {
+  color: #431ce0;
+}
+.hero {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 200px 10% 80px;
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.65)),
+    url('https://e-services.bnb.bj/static/img/home_cover.jpg') center / cover no-repeat;
+}
+
+.hero h1 {
+  max-width: 900px;
+  font-size: 4.2rem;
+  font-weight: 700;
+  line-height: 1.3;
+  margin-bottom: 40px;
+}
+
+.hero p {
+  max-width: 880px;
+  font-size: 1.1rem;
+  line-height: 1.7;
+  margin-bottom: 50px;
+}
+
+.btn-demande {
+  display: inline-block;
+  background: #1ce061;
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  padding: 16px 40px;
+  border-radius: 4px;
+  transition: background 0.2s;
+}
+
+.btn-demande:hover {
+  background: #0fc8a9;
+}
+
+@media (max-width: 900px) {
+  .navbar {
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .navbar nav {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+  }
+
+  .hero h1 {
+    font-size: 2.4rem;
+  }
+}
+
+
