@@ -437,6 +437,23 @@ body {
   gap: 8px;
 }
 
+.icone {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+}
+
+.sidebar-nav a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.icone-bleu  { color: #1f4ca4; }
+.icone-vert  { color: #1e8e5a; }
+.icone-jaune { color: #b8860b; }
+.icone-rouge { color: #c62828; }
+
 @media (max-width: 1100px) {
   .catalogue {
     grid-template-columns: repeat(2, minmax(0, 1fr));
