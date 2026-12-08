@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Tableau de bord - Bibliothèque UATM GASA</title>
-    <link rel="stylesheet" href="./assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/style.css?v=<?= time() ?>">
 </head>
 <body>
 <div class="admin">
@@ -21,24 +21,36 @@
 
         <nav class="sidebar-nav">
             <a href="dashboard.php" class="actif">
-                <img src="../assets/bleu/dashboard.png" alt="Tableau de bord" class="icone">
+                <img src="../assets/images/bleu/dashboard.png" alt="Tableau de bord" class="icone">
                 Tableau de bord
             </a>
             <a href="livres.php">
-                <img src="../assets/bleu/livre.png" alt="Livres" class="icone">
+                <img src="../assets/images/bleu/livre.png" alt="Livres" class="icone">
                 Livres
             </a>
-            <a href="membres.php" class="actif">
-                <img src="../assets/bleu/membres.png" alt="Membres" class="icone">
+            <a href="membres.php">
+                <img src="../assets/images/bleu/membres.png" alt="Membres" class="icone">
                 Membres
             </a>
             <a href="emprunts.php">
-                <img src="../assets/bleu/emprunts.png" alt="Emprunts" class="icone">
+                <img src="../assets/images/bleu/emprunts.png" alt="Emprunts" class="icone">
                 Emprunts
             </a>
         </nav>
 
-        <a href="../index.php" class="sidebar-lien-public">Voir le catalogue public</a>
+        <div class="sidebar-bas">
+            <div class="admin-user">
+                <span class="avatar">A</span>
+                Administrateur
+            </div>
+
+            <a href="../index.php" class="sidebar-lien-public">Voir le catalogue public</a>
+
+            <a href="deconnexion.php" class="sidebar-deconnexion">
+                <img src="../assets/images/bleu/deconnexion.png" alt="" class="icone">
+                Déconnexion
+            </a>
+        </div>
     </aside>
 
     <main>
@@ -46,14 +58,6 @@
             <div>
                 <small>Back office</small>
                 <strong>Gestion de la bibliothèque</strong>
-            </div>
-            <div class="topbar-droite">
-                <div class="admin-user">
-                    <span class="avatar">A</span>
-                    Administrateur
-                </div>
-                <img src="../assets/images/bleu/deconnexion.png" alt="Se Déconnecter" class="icone"/>
-                <a href="deconnexion.php" class="btn-deconnexion">Déconnexion</a>
             </div>
         </header>
 
@@ -64,11 +68,21 @@
                     <h1>Tableau de bord</h1>
                     <p>Suivez l'activité de la bibliothèque et accédez rapidement aux actions essentielles.</p>
                 </div>
+        
                 <div class="actions">
                     <a href="emprunt-nouveau.php" class="btn btn-principal">Enregistrer un emprunt</a>
                     <a href="livres.php" class="btn">Gérer les livres</a>
                 </div>
             </div>
+
+            
+         <figure class="visuel-accueil">
+                <img src="../assets/images/admin.jpg" alt="Bibliothèque universitaire UATM GASA Formation">
+                <figcaption>
+                    La Bibliothèque universitaire de l'UATM GASA Formation met à votre disposition des
+                    ressources documentaires et pédagogiques pour faciliter l'accès au savoir.
+                </figcaption>
+            </figure>
 
             <div class="stats">
                 <article class="stat-carte">
@@ -81,7 +95,7 @@
 
                 <article class="stat-carte">
                     <div>
-                        <img src="../assets/images/bleu/membres_vert.png" alt="Membre" class="icone"/>
+                        <img src="../assets/images/cartes-stats/membres-vert.png" alt="Membre" class="icone"/>
                         <small>Membres inscrits</small>
                         <div class="valeur">7</div>
                         <div class="detail">3 nouveaux sur 30 jours</div>
@@ -90,7 +104,7 @@
 
                 <article class="stat-carte">
                     <div>
-                        <img src="../assets/images/bleu/livre_bleu.png" alt="Livre" class="icone"/>
+                        <img src="../assets/images/cartes-stats/livre-bleu.png" alt="Livre" class="icone"/>
                         <small>Emprunts en cours</small>
                         <div class="valeur">3</div>
                         <div class="detail">6 emprunts sur 30 jours</div>
