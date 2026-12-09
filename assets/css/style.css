@@ -773,6 +773,30 @@ body {
   background: #35568a;
   border-left: 4px solid #1f3a63;
 }
+.onglets {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.onglets a {
+  padding: 8px 16px;
+  border-radius: 999px;
+  background: #e8edf7;
+  color: var(--texte);
+  font-size: 0.85rem;
+  text-decoration: none;
+  transition: background 0.2s, color 0.2s;
+}
+
+.onglets a:hover { background: var(--bleu); color: #fff; }
+
+.onglets a.actif {
+  background: var(--accent);
+  color: var(--bleu-fonce);
+  font-weight: 700;
+}
 
 .pastille {
   display: inline-block;
@@ -785,6 +809,8 @@ body {
 
 .pastille-ok      { background: #dff5ea; color: #1e8e5a; }
 .pastille-rupture { background: #fde2dd; color: var(--rouge); }
+.pastille-info { background: #e3ebfa; color: var(--bleu); }
+.pastille-neutre { background: #eceef2; color: var(--gris); }
 
 .cellule-actions { white-space: nowrap; }
 
